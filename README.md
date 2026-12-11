@@ -2,7 +2,7 @@
 
 ### Praktikum Analisis Desain Berorientasi Objek
 
-- 🌱 I'm currently learning **PERTEMUAN 8 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN**
+- 🌱 I'm currently learning **PERTEMUAN 9 COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE KOMPONEN PERANGKAT LUNAK**
 
 - 📫 How to reach me **2406072@itg.ac.id**
 
